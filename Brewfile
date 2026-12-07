@@ -5,6 +5,9 @@
 brew "gh"
 brew "mas"
 
+# Runtime for Claude Code plugin hooks (e.g. ponytail)
+brew "node"
+
 # Apps
 cask "vorssaint"
 cask "claude"
