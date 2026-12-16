@@ -14,6 +14,7 @@ cask "claude"
 cask "microsoft-edge"
 cask "visual-studio-code"
 cask "nextcloud-talk"
+cask "stablyai/orca/orca", trusted: true   # third-party tap
 
 # App Store (needs App Store sign-in)
 mas "Xcode", id: 497799835
